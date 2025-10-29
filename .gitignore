@@ -1,0 +1,41 @@
+# ===================================================
+# MERN Stack .gitignore
+# ===================================================
+
+# 1. ไฟล์ความลับและ Environment Variables
+# (สำคัญมาก! ห้าม push รหัสผ่านหรือ API Keys ขึ้น GitHub)
+.env
+.env.local
+.env.development
+.env.production
+*.env
+
+# 2. Dependencies (สำหรับทั้ง Server และ Client)
+# (สำคัญมาก! ไฟล์เหล่านี้มีขนาดใหญ่มาก)
+node_modules/
+client/node_modules/
+
+# 3. ไฟล์ Build/Output (ที่สร้างจาก React)
+build/
+client/build/
+dist/
+
+# 4. ไฟล์ Log
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 5. ไฟล์ขยะจากระบบปฏิบัติการ (OS)
+.DS_Store
+Thumbs.db
+
+# 6. ไฟล์ตั้งค่า IDE/Editors
+.vscode/
+.idea/
+*.suo
+*.user
+
+# 7. ไฟล์ Test/Coverage Reports
+coverage/
+.nyc_output/
